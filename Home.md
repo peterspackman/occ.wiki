@@ -1,0 +1,3 @@
+The Open Computational Chemistry (OCC) library is a free and open-source collection of tools and algorithms for computational chemistry written in modern C++. Its current capabilities include a variety of computational tasks, including quantum chemistry calculations in the Self Consistent Field paradigm such as Hartree-Fock and Density Functional Theory.
+
+OCC is released under the GNU General Public License, which means that it can be freely used, modified, and distributed by anyone. It's designed to be modular wherever possible, facilitating users and developers to easily add new features and algorithms to the library.
