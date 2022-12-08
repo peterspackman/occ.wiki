@@ -1,0 +1,2 @@
+Gaussian Type Orbitals (GTO) basis sets of both the pure/spherical and Cartesian kind can be used throughout most of the library.
+The internal ordering is consistent with libcint, but utility functions to convert between common alternative orderings, as well as between Cartesian and pure orbitals are available.
