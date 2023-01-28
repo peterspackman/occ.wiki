@@ -1,4 +1,4 @@
-# Cross compilation for Windows
+# Cross compilation for windows from an ubuntu host
 
 ## Current workarounds/issues
 
