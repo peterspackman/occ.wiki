@@ -164,7 +164,8 @@ The `water.owf.json` file contains the wavefunction information.
 ## 3. Reviewing the output
 There's a lot of information in the output, so let's break some of it down.
 
-#### SCF cycles
+### SCF cycles
+
 This section:
 ```
 starting restricted scf iterations
