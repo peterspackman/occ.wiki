@@ -8,3 +8,7 @@ Basis sets are expected to be in `json` format, as provided by the [basis set ex
 ## Basis sets directory
 
 By default, `occ` will search the current path for a provided basis set name. Otherwise, it will search in the path specified by the `OCC_BASIS_PATH` environment variable.
+
+## Density fitting
+
+Density fitting basis sets are available e.g. `def2-universal-jkfit`.
