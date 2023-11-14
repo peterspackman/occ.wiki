@@ -671,7 +671,7 @@ nn      Rn      Rc                Symop  E_crys   ES_AB   ES_BA     E_S    E_nn 
 These are the crystal growth energies, in the last column, with various contributions to them:
 - `E_crys` corresponds to the dimer interaction energy (the same quantity calculated by the Total of the `occ pair` command)
 - `E_S` is the portion of the solvation free energy attributed to this interaction
-` `E_nn` is the contribution from the `E_crys` for all the interactions that aren't in the nearest neighbors. If the calculation was limited to only nearest neighbours, this term would be 0. See [the paper](https://pubs.rsc.org/en/content/articlehtml/2023/sc/d2sc06761g) for more details.
+- `E_nn` is the contribution from the `E_crys` for all the interactions that aren't in the nearest neighbors. If the calculation was limited to only nearest neighbours, this term would be 0. See [the paper](https://pubs.rsc.org/en/content/articlehtml/2023/sc/d2sc06761g) for more details.
 
 Then we have the free energy estimates:
 ```
